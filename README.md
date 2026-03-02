@@ -1,3 +1,4 @@
+
 # Analytics Pro Dashboard
 
 A full-stack marketing analytics dashboard using real campaign data with machine learning insights including K-Means clustering, classification models, and association rule mining.
@@ -261,3 +262,7 @@ Created with ❤️ using real marketing campaign data
 - Dataset: DWDM Marketing Campaign Data
 - Libraries: React, Flask, Scikit-learn, Recharts
 - Icons: Lucide React
+=======
+# Analyzing-Brand-Sales-Growth-Through-Top-Purchase-Platforms
+Analyzed customer purchase behavior across digital platforms using data preprocessing and classification techniques. Applied FP-Growth to identify key sales drivers and high-value channels. Delivered insights to support data-driven marketing decisions.
+
